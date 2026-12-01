@@ -12,8 +12,8 @@
         "type": "object",
         "properties": {
           "id": {
-            "type": "string",
-            "format": "UUID"
+            "type": "integer",
+            "format": "int64"
           },
           "title": {
             "type": "string"
